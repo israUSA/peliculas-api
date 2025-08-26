@@ -1,0 +1,8 @@
+# Ignorar carpeta .vs
+.vs/
+
+# Ignorar otros archivos generados por .NET
+bin/
+obj/
+*.suo
+*.user
